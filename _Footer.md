@@ -1,0 +1,1 @@
+[aur-pkgbuilder](https://github.com/Firstp1ck/aur-pkgbuilder) · MIT License · Wiki pages use the same [Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-code-of-conduct) as the parent repository.
